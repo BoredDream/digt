@@ -1,0 +1,5 @@
+/data
+
+# Claude Code related
+.claude/
+CLAUDE.md
